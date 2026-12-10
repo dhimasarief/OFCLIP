@@ -1,0 +1,15 @@
+search C (9, 2, 1): 35.59 GFLOPs, 1 head(s), 104.6 triplets/s
+uniform C (9): 79.21 GFLOPs, 1 head(s), 56.5 triplets/s
+search P (10, 7, 3): 58.85 GFLOPs, 1 head(s), 73.7 triplets/s
+uniform P (8): 70.48 GFLOPs, 1 head(s), 60.7 triplets/s
+search S (8, 2, 1): 32.68 GFLOPs, 1 head(s), 126.7 triplets/s
+uniform S (9): 79.21 GFLOPs, 1 head(s), 46.1 triplets/s
+search W (8, 1, 1): 29.77 GFLOPs, 1 head(s), 112.3 triplets/s
+uniform W (8): 70.48 GFLOPs, 1 head(s), 49.6 triplets/s
+fixed12 (12): 105.38 GFLOPs, 1 head(s), 40.3 triplets/s
+fixed4 (3,6,9,12): 105.38 GFLOPs, 4 head(s), 38.9 triplets/s
+head training, target C: 0.71 s on 9082 triplets
+head training, target P: 0.79 s on 12792 triplets
+head training, target S: 1.01 s on 7585 triplets
+head training, target W: 0.78 s on 12187 triplets
+saved

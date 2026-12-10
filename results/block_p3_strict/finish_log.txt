@@ -1,0 +1,9 @@
+CW_to_PS search 6.88 98.06
+CW_to_PS uniform 11.95 94.91
+CW_to_PS fixed12 11.68 94.87
+CW_to_PS fixed4 12.21 95.0
+PS_to_CW search 14.5 94.16
+PS_to_CW uniform 17.15 91.86
+PS_to_CW fixed12 16.18 91.68
+PS_to_CW fixed4 11.81 96.15
+saved

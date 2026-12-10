@@ -1,0 +1,13 @@
+100 new configs, 244s
+200 new configs, 430s
+300 new configs, 623s
+400 new configs, 792s
+500 new configs, 956s
+600 new configs, 1114s
+700 new configs, 1275s
+800 new configs, 1430s
+900 new configs, 1588s
+1000 new configs, 1746s
+1100 new configs, 1899s
+1200 new configs, 2045s
+search complete
